@@ -1,0 +1,23 @@
+{
+  "entities": {
+    "textbook": {
+      "title": "Textbook",
+      "description": "Information about a textbook including its PDF content in base64 format.",
+      "type": "object",
+      "properties": {
+        "grade": { "type": "string" },
+        "subject": { "type": "string" },
+        "fileName": { "type": "string" },
+        "base64Data": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["grade", "subject", "fileName", "base64Data"]
+    }
+  },
+  "firestore": {
+    "textbooks": {
+      "schema": "textbook",
+      "description": "Collection of uploaded textbooks."
+    }
+  }
+}
